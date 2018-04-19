@@ -1,5 +1,5 @@
-## Opensis-ce bulk student creation program -- version 0.9 (as of 4/19/18)##
-
+## Opensis-ce bulk student creation program ##
+### -- version 0.9 (as of 4/19/18)### 
 Opensis-CE has been a very useful tool for schools in managing student information.  This program was created to aid in creating a mass student upload to get lots of students into the program without too much hassle.  There are many ways that OPENSIS-CE can be configured & modified for an institution's use.  This program deals only with the base information.  
 
 ++ 4/19/2018 -- First commit. Current operational: creating BASIC student account ONLY.  Future commits will include parent/primary & secondary contact information. 
